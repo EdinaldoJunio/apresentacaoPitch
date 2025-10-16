@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: #F4F7F5;
+    overflow: auto;
+    position: relative;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0px;
+    background-color: #08090A;
+    width: 100%;
+    position: sticky;
+    top: 0;
+}
+
+.menu {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+
+    a {
+        text-decoration: none;
+        color: #f4f7f5;
+        font-size: 18px;
+        font-family: "Montserrat", sans-serif;
+    }
+}
+
+.titulo {
+    font-family: "Open Sans", sans-serif;
+    text-align: left;
+}
+
+.caixa {
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.caixa-titulo {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+}
+
+
+.texto {
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+}
+
+#inicio {
+    div {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-family: "Open Sans", sans-serif;
+    }
+
+    img {
+        width: 300px;
+        height: 300px;
+        border-radius: 100%;
+        object-fit: cover;
+    }
+}
+
+#sobre,
+#contatos,
+#projeto {
+    margin-top: 75px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+}
+
+#botao-wpp {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    align-items: center;
+    gap: 10px;
+    background-color: #202020;
+    transition: all 0.3s ease;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+
+    span {
+        color: white;
+        font-size: 16px;
+        font-family: "Roboto", sans-serif;
+    }
+}
+
+#botao-wpp:hover {
+    background-color: #25d366;
+}
+
+#botao-email {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: #202020;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+
+    span {
+        color: white;
+        font-size: 16px;
+        font-family: "Roboto", sans-serif;
+    }
+}
+
+#botao-email:hover {
+    background-color: #0072c6;
+}
+
+#caixa-contato {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    width: 100%;
+}
